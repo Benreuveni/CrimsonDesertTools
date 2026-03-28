@@ -26,6 +26,7 @@ namespace EquipHide
         SpecialWeapons,   // 0xADF9 - 0xAE02 (musket, bomb, fan, etc.)
         Tools,            // 0xAE06 - 0xAE1D, 0x0F4F
         Lanterns,         // 0xAE1E - 0xAE20
+        Helms,            // 0xAD5B - 0xAD60, 0xADB8
         COUNT
     };
 
@@ -36,7 +37,7 @@ namespace EquipHide
     {
         constexpr std::string_view names[] = {
             "OneHandWeapons", "TwoHandWeapons", "Shields", "Bows",
-            "SpecialWeapons", "Tools", "Lanterns"};
+            "SpecialWeapons", "Tools", "Lanterns", "Helms"};
         return names[static_cast<std::size_t>(cat)];
     }
 
@@ -77,4 +78,3 @@ namespace EquipHide
     const std::unordered_map<uint32_t, Category>& get_part_map();
 
 } // namespace EquipHide
-

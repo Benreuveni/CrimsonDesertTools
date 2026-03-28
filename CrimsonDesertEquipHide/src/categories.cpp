@@ -143,14 +143,17 @@ namespace EquipHide
     //   0xAE1F  CD_Lantern                        Lantern
     //   0xAE20  CD_Lantern_Ring                   Lantern Ring
     //
-    // NOT classified (system / accessories / mount / excluded):
-    //   0xAD55  CD_Horse_Hair                 Horse Hair
+    // Helms (0xAD5B - 0xAD60, 0xADB8):
     //   0xAD5B  CD_Helm                       Helm
     //   0xAD5C  CD_Helm_Acc                   Helm Accessory
     //   0xAD5D  CD_Helm_Acc_01                Helm Accessory 1
     //   0xAD5E  CD_Helm_Acc_02                Helm Accessory 2
     //   0xAD5F  CD_Helm_Small                 Helm (Small)
     //   0xAD60  CD_Helm_Visione_Belt          Helm Visione Belt
+    //   0xADB8  CD_Helm_Flight                Flight Helmet
+    //
+    // NOT classified (system / accessories / mount / excluded):
+    //   0xAD55  CD_Horse_Hair                 Horse Hair
     //   0xAD8C  CD_Ring_R                     Accessory (ring R)
     //   0xAD8D  CD_Ring_L                     Accessory (ring L)
     //   0xAD8E  CD_Glasses                    Accessory (glasses)
@@ -174,7 +177,6 @@ namespace EquipHide
     //   0xADB5  CD_Abyss_Gauntlet             Abyss Gauntlet (variant)
     //   0xADB6  CD_Abyss_Gauntlet_01          Abyss Gauntlet 1
     //   0xADB7  CD_Abyss_Gauntlet_02          Abyss Gauntlet 2
-    //   0xADB8  CD_Helm_Flight                Flight Helmet
     //   0xADB9  CD_Saddle                     Saddle
     //   0xADBA  CD_Saddle_Hook                Saddle Hook
     //   0xADBB  CD_Saddle_Belt                Saddle Belt
@@ -313,6 +315,14 @@ namespace EquipHide
         {"CD_Tool_Hyperspace_RemoteControl", 0xAE1E},
         {"CD_Lantern",                  0xAE1F},
         {"CD_Lantern_Ring",             0xAE20},
+        // Helms
+        {"CD_Helm",                     0xAD5B},
+        {"CD_Helm_Acc",                 0xAD5C},
+        {"CD_Helm_Acc_01",              0xAD5D},
+        {"CD_Helm_Acc_02",              0xAD5E},
+        {"CD_Helm_Small",               0xAD5F},
+        {"CD_Helm_Visione_Belt",        0xAD60},
+        {"CD_Helm_Flight",              0xADB8},
     };
     // clang-format on
 
